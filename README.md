@@ -17,6 +17,7 @@ The results describe one task and one training run per setting. The earlier runs
 
 [Experiment report](docs/experiment-report.md) · [Raw evaluation and profiling JSON](results/) · [Concept notes](docs/concept-revision-notes.md)
 
+[Watch the side-by-side demo](SmolVLA-Episode-7-Comparison.mp4) — Episode 7 compares one versus five actions per prediction using the same checkpoint.
 ## Reproduce the experiment
 
 1. **Baseline.** On Linux with CUDA and Python 3.12, install `requirements.txt` in a virtual environment, then run `bash experiment.sh eval` for one smoke episode. For ten trials, run `EVAL_EPISODES=10 SEED=42 bash experiment.sh eval HuggingFaceVLA/smolvla_libero runs/baseline-10`. If LIBERO asks for a custom dataset folder, answer `N` to accept its default.
