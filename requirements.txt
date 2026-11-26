@@ -1,0 +1,1 @@
+lerobot[smolvla,libero,peft]==0.5.1
